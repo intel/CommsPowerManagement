@@ -5,7 +5,7 @@ Each tool is self contained and is built with its own Makefile.
 
 ## Tools
 
-- `ebof_tools/freqtracker` - tracks per-CPU frequency requests and actual frequency transitions.
+- `ebpf_tools/freqtracker` - tracks per-CPU frequency requests and actual frequency transitions.
 - `ebpf_tools/uncoretracker` - live view of per-package/die uncore frequency config (min/max/current) and who last changed each limit.
 
 ## Building
