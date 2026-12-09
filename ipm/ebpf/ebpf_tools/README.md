@@ -13,7 +13,7 @@ Each tool is self contained and is built with its own Makefile.
 Each tool is built independently, for example:
 
 ```
-make -C usertools/freqtracker
+make -C ebpf_tools/freqtracker
 ```
 
 See the README.md inside each tool directory for the build requirements and usage details.
